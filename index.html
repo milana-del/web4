@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 4 - Bootstrap</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="">
+        <div class="container">
+            <div class="row align-items-center py-3">
+                <div class="col-12">
+                    <div class="d-flex flex-column flex-md-row align-items-center">
+                        <img src="logo.png" alt="Логотип Chase Atlantic" class="logo me-md-3 mb-2 mb-md-0">
+                        <h1 class="text-white text-center text-md-start m-0">Chase Atlantic Fans</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="bg-primary">
+        <div class="container">
+            <ul class="nav nav-pills flex-column flex-md-row justify-content-center">
+                <li class="nav-item text-center"><a class="nav-link text-white " href="#home">Главная</a></li>
+                <li class="nav-item text-center"><a class="nav-link text-white " href="#contact-form">Форма</a></li>
+                <li class="nav-item text-center"><a class="nav-link text-white " href="#table">Таблица</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <div class="row  g-4">
+            <section class="col-12 order-2 order-md-1 " id="home">
+                <div class="bg-white p-3 rounded shadow-sm">
+                    <h2 class="text-purple border-purple pb-2">Добро пожаловать на фанатский сайт Chase Atlantic!</h2>
+                    <p class="mb-0">Chase Atlantic — австралийская музыкальная группа, играющая в жанрах R&B, поп и рок. Группа состоит из трёх участников: Митча Кейва, Клинта Кейва и Кристиана Энтони.</p>
+                </div>
+            </section>
+
+            <section class="col-12 order-1 order-md-2" id="table">
+                <div class="bg-white p-3 rounded shadow-sm">
+                    <h2 class="text-purple border-purple pb-2">Дискография Chase Atlantic</h2>
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-striped table-hover text-center align-middle">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Название альбома</th>
+                                    <th>Год выпуска</th>
+                                    <th>Тип релиза</th>
+                                    <th>Количество треков</th>
+                                    <th>Примечания</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold">Beauty In Death</td>
+                                    <td>2021</td>
+                                    <td>Студийный альбом</td>
+                                    <td>16</td>
+                                    <td  rowspan="3"   >Альбомы получили положительные отзывы критиков</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Phases</td>
+                                    <td>2019</td>
+                                    <td>Студийный альбом</td>
+                                    <td>13</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Chase Atlantic</td>
+                                    <td>2017</td>
+                                    <td>Дебютный альбом</td>
+                                    <td>12</td>
+                                    
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Part Three (EP)</td>
+                                    <td>2018</td>
+                                    <td rowspan="3">Мини-альбом</td>
+                                    <td>6</td>
+                                    <td>Предшественник альбома "Phases"</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Nostalgia (EP)</td>
+                                    <td>2015</td>
+                                    <td>5</td>
+                                    <td>Включает трек "Friends"</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">Dalliance (EP)</td>
+                                    <td>2014</td>
+                                    <td>6</td>
+                                    <td>Первый мини-альбом группы</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section class="col-12 order-3" id="links">
+                <div class="bg-white p-3 rounded shadow-sm">
+                    <h2 class="text-purple border-purple pb-2">Ссылки по заданию</h2>
+                    <div class="row g-2 ">
+                        <div class="mb-2 p-2"><a href="http://kubsu.ru" class="text-purple">kubsu.ru (абсолютная)</a></div>
+                        <div class="mb-2 p-2"><a href="https://kubsu.ru" class="text-purple">kubsu.ru (HTTPS)</a></div>
+                        <div class="mb-2 p-2"><a href="https://vk.com/chaseatlanticcc"><img src="linkphoto.png" alt="Ссылка-изображение" class="img-fluid"></a></div>
+                        <div class="mb-2 p-2"><a href="/about" class="text-purple">О нас</a></div>
+                        <div class="mb-2 p-2"><a href="/" class="text-purple">Главная</a></div>
+                        <div class="mb-2 p-2"><a href="#table" class="text-purple">К таблице</a></div>
+                        <div class="mb-2 p-2"><a href="https://example.com?param1=value1&param2=value2&param3=value3" class="text-purple">Ссылка с параметрами</a></div>
+                        <div class="mb-2 p-2"><a href="https://example.com/page?id=123" class="text-purple">Ссылка с id</a></div>
+                        <div class="mb-2 p-2"><a href="page.html" class="text-purple">Текущий каталог</a></div>
+                        <div class="mb-2 p-2"><a href="about/page.html" class="text-purple">Каталог about</a></div>
+                        <div class="mb-2 p-2"><a href="../page.html" class="text-purple">Уровень выше</a></div>
+                        <div class="mb-2 p-2"><a href="../../page.html" class="text-purple">Два уровня выше</a></div>
+                        <div class="mb-2 p-2"><p class="mb-0">Это <a href="https://example.com" class="text-purple">контекстная ссылка</a> в тексте абзаца.</p></div>
+                        <div class="mb-2 p-2"><a href="https://en.m.wikipedia.org/wiki/Chase_Atlantic#Career" class="text-purple">Фрагмент wikipedia</a></div>
+                        <div class="mb-2 p-2">
+                            <img class="img-fluid" src="i.jfif" alt="Карта изображения" usemap="#image-map">
+                            <map name="image-map">
+                                <area shape="rect" coords="425,0,1000,500" href="https://chaseatlantic.com/" alt="Прямоугольная область">
+                                <area shape="circle" coords="200,190,150" href="https://music.yandex.ru/artist/4832983" alt="Круглая область">
+                            </map>
+                        </div>
+                        <div class="mb-2 p-2"><a href="" class="text-purple">Пустая ссылка</a></div>
+                        <div class="mb-2 p-2"><a class="text-purple">Ссылка без href</a></div>
+                        <div class="mb-2 p-2"><a href="https://example.com" rel="nofollow" class="text-purple">NoFollow ссылка</a></div>
+                        <div class="mb-2 p-2"><a href="https://example.com" rel="noindex" class="text-purple">NoIndex ссылка</a></div>
+                        <div class="mb-2 p-2">
+                            <ul class="list-unstyled">
+                                <li><a href="https://example1.com" class="text-purple">Пример 1</a></li>
+                                <li><a href="https://example2.com" class="text-purple">Пример 2</a></li>
+                            </ul>
+                        </div>
+                        <div class="mb-2 p-2"><a href="ftp://user:password@example.com/file.txt" class="text-purple">FTP с авторизацией</a></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="col-12 order-4" id="contact-form">
+                <div class="bg-white p-3 rounded shadow-sm">
+                    <h2 class="text-purple border-purple pb-2">Форма</h2>
+                    <form id="feedback-form">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-bold">Имя:</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label fw-bold">Телефон:</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" required pattern="^\+7\d{10}$" placeholder="+79999999999">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Email:</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="birthdate" class="form-label fw-bold">Дата рождения:</label>
+                            <input type="date" class="form-control" id="birthdate" name="birthdate" required>
+                        </div>
+                        <div class="mb-3">
+                            <span class="form-label fw-bold">Пол:</span>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" id="male" value="male" required>
+                                <label class="form-check-label " for="male">Мужской</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" id="female" value="female">
+                                <label class="form-check-label" for="female">Женский</label>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="languages" class="form-label fw-bold">Любимый язык программирования:</label>
+                            <select multiple class="form-select" id="languages" name="languages">
+                                <option value="pascal">Pascal</option>
+                                <option value="Python">Python</option>
+                                <option value="C++">C++</option>
+                                <option value="C">C</option>
+                                <option value="JavaScript">JavaScript</option>
+                                <option value="PHP">PHP</option>
+                                <option value="Java">Java</option>
+                                <option value="Haskel">Haskel</option>
+                                <option value="Clojure">Clojure</option>
+                                <option value="Prolog">Scala</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="bio" class="form-label fw-bold">Биография:</label>
+                            <textarea class="form-control" id="bio" name="bio" required minlength="10"></textarea>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="agreement" name="agreement" required>
+                            <label class="form-check-label fw-bold" for="agreement">С контрактом ознакомлен(а)</label>
+                        </div>
+                        <button type="submit" class="btn btn-dark w-100">Сохранить</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="text-white py-4 mt-4">
+        <div class="container">
+            <p class="mb-1 text-center">&copy; 2025 Chase Atlantic Fans.</p>
+            <p class="mb-0 text-center">Фанатский сайт, не связанный с официальными представителями группы.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('feedback-form').addEventListener('submit', function(event) {
+            const phoneInput = document.getElementById('phone');
+            const phoneValue = phoneInput.value.trim();
+
+            if (!phoneValue.startsWith('+7') || phoneValue.length !== 12) {
+                event.preventDefault();
+                alert('Телефон должен начинаться с +7 и содержать 10 цифр после него');
+                phoneInput.focus();
+                return false;
+            }
+
+            const digitOnly = phoneValue.substring(2);
+            if (!/^\d{10}$/.test(digitOnly)) {
+                event.preventDefault();
+                alert('После +7 должны быть только цифры');
+                phoneInput.focus();
+                return false;
+            }
+        });
+       
+        document.getElementById('birthdate').max = new Date().toISOString().split('T')[0];
+    </script>
+</body>
+</html>
